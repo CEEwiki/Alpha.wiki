@@ -1,0 +1,3 @@
+<div class="wiki_entry"> <h1><u>Schematic for 25 Hz Differential to Single Ended Filter</u></h1> <p>Design information for 25 Hz differential input to single ended output bessel filter boards. These boards contain a bank of 3 Multiple feedback 25 Hz bessel filter: 2 with differential input to single output and 1 with single input and output. The filters also include mean shifting to 2.5v.</p> <p>
+
+<p><a href="https://github.com/CEEwiki/Alpha/blob/master/Filter_Board.zip" download> Filter_Board.zip </p><br/></p></div>
