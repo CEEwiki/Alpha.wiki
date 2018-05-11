@@ -1,6 +1,48 @@
 <h2>Narada Schematic</h2>
 <p><a href="https://github.com/CEEwiki/Alpha/blob/master/Narada%20Datasheet.pdf" download>Narada Datasheet.pdf</p>
 
-<h2><img src="/groups/workgroup/wiki/0726c/images/__thumbs__/ae1f9.JPG" name="/groups/workgroup/wiki/0726c/images/ae1f9.JPG#741.6x612" title="Schematic" longdesc="/groups/workgroup/wiki/0726c/images/ae1f9.JPG#741.6x612" role="button" alt="Schematic" class="thumbnail aligncenter" tabindex="0" /></h2> 
+<h2>Narada Output Pins</h2> 
+<p><a href="DOCADDRESS.pdf" download>DOCNAME</p>
 
-<h2><br class=" /></h2> <h2>Narada Output Pins</h2> <h2><img src="/groups/workgroup/wiki/0726c/images/__thumbs__/62b34.png" name="/groups/workgroup/wiki/0726c/images/62b34.png#525.1287606930291x573.8495734995579" title=" class="aligncenter thumbnail" role="button" alt=" longdesc="/groups/workgroup/wiki/0726c/images/62b34.png#525.1287606930291x573.8495734995579" tabindex="0" /><br class=" />Narada Parts List</h2><img src="/groups/workgroup/wiki/0726c/attachments/0ed7e/Narada%20Parts%20List.xls.png" alt="Download file &quot;Narada Parts List.xls&quot;" title="Download file &quot;Narada Parts List.xls&quot;" longdesc="/groups/workgroup/wiki/0726c/attachments/0ed7e/Narada%20Parts%20List.xls" class="attachment_handle_img quicklookable" /><br class=" /><br class=" /> <h2>ATMega128 MCU<br class=" /></h2><img src="/groups/workgroup/wiki/0726c/attachments/334e8/AVR%20ATmega128%20User%20Manual.PDF.png" alt="Download file &quot;AVR ATmega128 User Manual.PDF&quot;" title="Download file &quot;AVR ATmega128 User Manual.PDF&quot;" longdesc="/groups/workgroup/wiki/0726c/attachments/334e8/AVR%20ATmega128%20User%20Manual.PDF" class="attachment_handle_img" /><br class=" /><br class=" /> <h2>CC2420 Radio<br class=" /></h2><img src="/groups/workgroup/wiki/0726c/attachments/dea6b/CC2420%20Datasheet.pdf.png" alt="Download file &quot;CC2420 Datasheet.pdf&quot;" longdesc="/groups/workgroup/wiki/0726c/attachments/dea6b/CC2420%20Datasheet.pdf" class="attachment_handle_img quicklookable" title="Download file &quot;CC2420 Datasheet.pdf&quot;" /><br class=" /><img src="/groups/workgroup/wiki/0726c/attachments/ff77d/CC2420DK%20User%20Manual.pdf.png" alt="Download file &quot;CC2420DK User Manual.pdf&quot;" longdesc="/groups/workgroup/wiki/0726c/attachments/ff77d/CC2420DK%20User%20Manual.pdf" class="attachment_handle_img quicklookable" title="Download file &quot;CC2420DK User Manual.pdf&quot;" /><br class=" /><img src="/groups/workgroup/wiki/0726c/attachments/dbb6c/CC2420%20Demo%20Board%20User%20Manual.PDF.png" alt="Download file &quot;CC2420 Demo Board User Manual.PDF&quot;" longdesc="/groups/workgroup/wiki/0726c/attachments/dbb6c/CC2420%20Demo%20Board%20User%20Manual.PDF" class="attachment_handle_img" title="Download file &quot;CC2420 Demo Board User Manual.PDF&quot;" /><br class=" /><img src="/groups/workgroup/wiki/0726c/attachments/b9efc/CC2420%20Daughter%20Board%20User%20Manual.pdf.png" alt="Download file &quot;CC2420 Daughter Board User Manual.pdf&quot;" longdesc="/groups/workgroup/wiki/0726c/attachments/b9efc/CC2420%20Daughter%20Board%20User%20Manual.pdf" class="attachment_handle_img quicklookable" title="Download file &quot;CC2420 Daughter Board User Manual.pdf&quot;" /><br class=" /><img src="/groups/workgroup/wiki/0726c/attachments/99177/High%20Powered%20Radio%20Design%20Manual.pdf.png" alt="Download file &quot;High Powered Radio Design Manual.pdf&quot;" class="attachment_handle_img quicklookable" longdesc="/groups/workgroup/wiki/0726c/attachments/99177/High%20Powered%20Radio%20Design%20Manual.pdf" title="Download file &quot;High Powered Radio Design Manual.pdf&quot;" /><br class=" /> <h2><br class=" /></h2> <h2>ATMEL AVRISPmkII</h2> <div><img src="/groups/workgroup/wiki/0726c/attachments/af230/AVRISPmkII%20Application%20Note.pdf.png" alt="Download file &quot;AVRISPmkII Application Note.pdf&quot;" class="attachment_handle_img quicklookable" longdesc="/groups/workgroup/wiki/0726c/attachments/af230/AVRISPmkII%20Application%20Note.pdf" title="Download file &quot;AVRISPmkII Application Note.pdf&quot;" /><br class=" /></div><br class=" /> <h2>16-bit A2D</h2><img src="/groups/workgroup/wiki/0726c/attachments/1dc20/ADS8341%20Analog-To-Digital%20Converter.PDF.png" alt="Download file &quot;ADS8341 Analog-To-Digital Converter.PDF&quot;" title="Download file &quot;ADS8341 Analog-To-Digital Converter.PDF&quot;" longdesc="/groups/workgroup/wiki/0726c/attachments/1dc20/ADS8341%20Analog-To-Digital%20Converter.PDF" class="attachment_handle_img" /><br class=" /><br class=" /> <h2>12-bit D2A</h2><img src="/groups/workgroup/wiki/0726c/attachments/bc7de/DAC7612%20Digital%202%20Analog%20Converter.PDF.png" alt="Download file &quot;DAC7612 Digital 2 Analog Converter.PDF&quot;" title="Download file &quot;DAC7612 Digital 2 Analog Converter.PDF&quot;" longdesc="/groups/workgroup/wiki/0726c/attachments/bc7de/DAC7612%20Digital%202%20Analog%20Converter.PDF" class="attachment_handle_img" /><br class=" /><br class=" /> <h2>128KB SRAM</h2><img src="/groups/workgroup/wiki/0726c/attachments/5191d/CY62128%2012Kx8%20Static%20RAM.pdf.png" alt="Download file &quot;CY62128 12Kx8 Static RAM.pdf&quot;" longdesc="/groups/workgroup/wiki/0726c/attachments/5191d/CY62128%2012Kx8%20Static%20RAM.pdf" class="attachment_handle_img quicklookable" title="Download file &quot;CY62128 12Kx8 Static RAM.pdf&quot;" /><br class=" /><br class=" /> <h2>Voltage Regulators</h2><img src="/groups/workgroup/wiki/0726c/attachments/a2322/2986A%20Voltage%20Regulator.PDF.png" alt="Download file &quot;2986A Voltage Regulator.PDF&quot;" title="Download file &quot;2986A Voltage Regulator.PDF&quot;" longdesc="/groups/workgroup/wiki/0726c/attachments/a2322/2986A%20Voltage%20Regulator.PDF" class="attachment_handle_img" /><br class=" /><br class=" /> <h2>Logic Level Converts</h2><img src="/groups/workgroup/wiki/0726c/attachments/a18f0/ADG3308%20Bidirection%20Logic%20Level%20Translators.PDF.png" alt="Download file &quot;ADG3308 Bidirection Logic Level Translators.PDF&quot;" title="Download file &quot;ADG3308 Bidirection Logic Level Translators.PDF&quot;" longdesc="/groups/workgroup/wiki/0726c/attachments/a18f0/ADG3308%20Bidirection%20Logic%20Level%20Translators.PDF" class="attachment_handle_img" /><br class=" /><br class=" /><br class=" />
+
+<h2>Narada Parts List</h2>
+<p><a href="/alpha/DOCADDRESS" download>DOCNAME</p>
+groups/workgroup/wiki/0726c/attachments/0ed7e/Narada%20Parts%20List.xls
+
+<h2>ATMega128 MCU</h2>
+<p><a href="/alpha/DOCADDRESS" download>DOCNAME</p>
+<p>ATmega128 User Manual.PDF /groups/workgroup/wiki/0726c/attachments/334e8/AVR%20ATmega128%20User%20Manual.PDF" class="attachment_handle_img" /></p>
+
+<h2>CC2420 Radio</h2>
+<p><a href="/alpha/DOCADDRESS" download>DOCNAME</p>
+<p>CC2420%20Datasheet.pdf
+CC2420DK User Manual.pdf
+CC2420DK%20User%20Manual.pdf
+CC2420 Demo Board User Manual.PDF
+Daughter Board User Manual.pdf
+High Powered Radio Design Manual.pdf
+</p>
+
+<h2>ATMEL AVRISPmkII</h2>
+<p><a href="/alpha/DOCADDRESS" download>DOCNAME</p>
+AVRISPmkII Application Note.pdf
+
+<h2>16-bit A2D</h2>
+<p><a href="/alpha/DOCADDRESS" download>DOCNAME</p>
+ADS8341 Analog-To-Digital Converter.PDF
+
+<h2>12-bit D2A</h2>
+<p><a href="/alpha/DOCADDRESS" download>DOCNAME</p>
+DAC7612 Digital 2 Analog Converter.PDF
+
+<h2>128KB SRAM</h2>
+<p><a href="/alpha/DOCADDRESS" download>DOCNAME</p>
+CY62128 12Kx8 Static RAM.pdf
+
+<h2>Voltage Regulators</h2>
+<p><a href="/alpha/DOCADDRESS" download>DOCNAME</p>
+2986A Voltage Regulator.PDF
+
+<h2>Logic Level Converts</h2>
+<p><a href="/alpha/DOCADDRESS" download>DOCNAME</p>
+ADG3308 Bidirection Logic Level Translators.PDF
