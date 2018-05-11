@@ -2,16 +2,15 @@
 <p><a href="https://github.com/CEEwiki/Alpha/blob/master/Narada%20Datasheet.pdf" download>Narada Datasheet.pdf</p>
 
 <h2>Narada Output Pins</h2> 
-<p><a href="DOCADDRESS.pdf" download>DOCNAME</p>
+<p><a href="https://github.com/CEEwiki/Alpha/blob/master/NaradaPins.pdf" download> NaradaPins.pdf </p>
 
 
 <h2>Narada Parts List</h2>
-<p><a href="/alpha/DOCADDRESS" download>DOCNAME</p>
-groups/workgroup/wiki/0726c/attachments/0ed7e/Narada%20Parts%20List.xls
+<p><a href="https://github.com/CEEwiki/Alpha/blob/master/Narada%20Parts%20List.xls" download> Narada Parts List.xls </p>
 
 <h2>ATMega128 MCU</h2>
-<p><a href="/alpha/DOCADDRESS" download>DOCNAME</p>
-<p>ATmega128 User Manual.PDF /groups/workgroup/wiki/0726c/attachments/334e8/AVR%20ATmega128%20User%20Manual.PDF" class="attachment_handle_img" /></p>
+<p><a href="https://github.com/CEEwiki/Alpha/blob/master/AVR%20ATmega128%20User%20Manual.PDF" download> AVR ATmega128 User Manual.PDF </p>
+
 
 <h2>CC2420 Radio</h2>
 <p><a href="/alpha/DOCADDRESS" download>DOCNAME</p>
