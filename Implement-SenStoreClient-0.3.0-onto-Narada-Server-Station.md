@@ -1,0 +1,1 @@
+<div class="wiki_entry"> <p><b>Copy in </b></p> <p>daqlib.py</p> <p>/scshm</p> <p>/config</p> <p><br class=" /></p> <p><b>Config client set up</b></p> <p>Use NCB-ice.cfg</p></div>
